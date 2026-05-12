@@ -1,0 +1,25 @@
+# Virtual Environment
+sawit_env/
+venv/
+env/
+
+# Dataset
+data_test/
+My-First-Project-1/
+*.zip
+
+# Hasil deteksi
+runs/
+hasil_deteksi/
+
+# Temporary files
+*.tmp
+temp_*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
